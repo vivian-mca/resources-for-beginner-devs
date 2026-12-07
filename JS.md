@@ -17,4 +17,5 @@ with vanilla JavaScript](https://htmldom.dev/) | Tutorial |             |
 | [Codewars](https://www.codewars.com/dashboard) | Coding practice | |
 | [HackerRank](https://www.hackerrank.com/) | Coding practice | |
 | [Leetcode](https://leetcode.com/) | Coding practice | |
+| [Preserve Large Numbers and Identifiers in JSON](https://bestjson.com/learn/json-large-numbers) | Article | Explains JavaScript safe-integer limits, JSON parsing precision loss and when identifiers can be represented as strings. |
 
